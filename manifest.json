@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "black",
+  "description": "",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "background_tab": [0, 0, 0],
+      "toolbar": [0, 0, 0],
+      "tab_background_text": [255, 255, 255],
+      "tab_text": [255, 255, 255],
+      "bookmark_text": [255, 255, 255],
+      "ntp_background": [0, 0, 0],
+      "ntp_text": [255, 255, 255],
+      "ntp_link": [100, 149, 237],
+      "ntp_header": [255, 255, 255],
+      "ntp_section": [0, 0, 0],
+      "ntp_section_text": [255, 255, 255],
+      "ntp_section_link": [100, 149, 237],
+      "button_background": [30, 30, 30],
+      "tab_selected": [60, 60, 60]
+    }
+  }
+}
